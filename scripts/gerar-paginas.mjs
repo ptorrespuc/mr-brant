@@ -376,6 +376,6 @@ const urls = [
   ...produtos.map((p) => `  <url><loc>${p.url}</loc>${dia(p.updated_at) ? `<lastmod>${dia(p.updated_at)}</lastmod>` : ''}${p.fotos.slice(0, 3).map((f) => `<image:image><image:loc>${esc(f)}</image:loc></image:image>`).join('')}</url>`),
 ];
 writeFileSync(join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.join('\n')}\n</urlset>\n`);
-writeFileSync(join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin.html\nDisallow: /admin\nDisallow: /prototype.html\nDisallow: /Mr.Brant.dc.html\n\nSitemap: ${SITE}/sitemap.xml\n`);
+writeFileSync(join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin.html\nDisallow: /admin\nDisallow: /prototype.html\nDisallow: /Mr.Brant.dc.html\nDisallow: /cifras.pdf\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
 console.log(`${produtos.length} páginas de produto geradas; sitemap com ${urls.length} endereços; ${itens.length} itens no arquivo do Merchant Center.`);
