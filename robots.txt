@@ -4,6 +4,5 @@ Disallow: /admin.html
 Disallow: /admin
 Disallow: /prototype.html
 Disallow: /Mr.Brant.dc.html
-Disallow: /cifras.pdf
 
 Sitemap: https://mrbrant.com.br/sitemap.xml
